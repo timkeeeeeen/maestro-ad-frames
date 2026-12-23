@@ -1,0 +1,15 @@
+{
+  "name": "maestro-ad-frames",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Create three editable LinkedIn ad frames with a local Figma Design plugin.",
+  "scripts": {
+    "build": "tsc --strict --lib ES2020 --types @figma/plugin-typings --target ES2017 --module none --outFile docs/code.js code.ts",
+    "test": "node test.cjs docs/code.js && node --test manifest.test.cjs"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "1.143.0",
+    "typescript": "5.9.3"
+  }
+}

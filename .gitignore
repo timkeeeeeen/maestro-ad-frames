@@ -1,0 +1,4 @@
+node_modules/
+prepared/
+manifest.json
+.DS_Store

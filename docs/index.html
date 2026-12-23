@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three editable LinkedIn ads for Figma Design | Maestro Ad Frames</title>
+<meta name="description" content="Try three single-image ad layouts. Use a local Figma Design plugin to edit each text layer, then review the exported PNG with your LinkedIn feed copy.">
+<style>
+*{box-sizing:border-box}body{background:#f4f5ee;color:#102f26;margin:0;font:17px/1.55 system-ui,sans-serif}main{width:min(940px,90%);margin:0 auto;padding:26px 0 48px}header,footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;padding:14px 0;border-block:1px solid #b1c2b9}header{border-top:none}a{color:#185443;text-underline-offset:4px;font-weight:620}a:hover{color:#5034ac}h1,h2{letter-spacing:-.04em;line-height:1.07;text-wrap:balance}h1{font-size:clamp(36px,6.5vw,68px);margin:44px 0 17px}h2{font-size:32px;margin:38px 0 14px}p,ol{max-width:730px}ol{padding-left:24px}li{padding-left:5px;margin-bottom:14px}li::marker{font-weight:bold}.gallery{display:grid;gap:18px;grid-template-columns:1200fr 628fr 502.4fr;align-items:end;margin:32px 0 18px}img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:14px;font-weight:620;margin-top:7px}code{font-size:.92em;overflow-wrap:anywhere}.note{font-size:15px;border-left:4px solid #809e32;padding:5px 16px;margin:24px 0}footer{border-bottom:none;margin-top:38px}
+@media(max-width:700px){.gallery{grid-template-columns:1fr .8fr;gap:12px}.gallery figure:first-child{grid-column:span 2}figcaption{font-size:12px}header,footer{font-size:15px}h1{margin-top:30px}}
+</style></head><body><main>
+<header><strong>Maestro Ad Frames</strong><a href="https://github.com/timkeeeeeen/maestro-ad-frames">Source on GitHub ↗</a></header>
+<h1>One LinkedIn ad in three sizes</h1>
+<p>Compare the same campaign in a landscape, square, and portrait frame. Edit the brand, headline, and call to action in Figma Design. The artwork stays on its own layer.</p>
+<div class="gallery">
+<figure><img src="landscape.svg" width="1200" height="628" alt="Landscape ad with the report illustration to the right of the question Which ads booked sales meetings?"><figcaption>Landscape · 1200 × 628</figcaption></figure>
+<figure><img src="square.svg" width="1200" height="1200" alt="Square version of the campaign report ad"><figcaption>Square · 1200 × 1200</figcaption></figure>
+<figure><img src="portrait.svg" width="720" height="900" alt="Portrait version of the campaign report ad"><figcaption>Portrait · 720 × 900</figcaption></figure>
+</div>
+<p>These examples show the SVG layouts. The plugin uses Inter Bold, so check the line breaks again in Figma.</p>
+<h2>Set up the frames</h2>
+<p class="note">Development build. We tested the importer in a simulated editor. Native Figma testing is pending. Start with a blank design file.</p>
+<ol><li>In the Figma desktop app, create a fresh development plugin for Figma Design. Choose the option that runs once without a user interface.</li>
+<li>Back up that starter folder. <a href="https://github.com/timkeeeeeen/maestro-ad-frames#try-the-development-build">Follow the setup guide</a> to keep your assigned plugin ID and install the compiled code. The plugin needs no network access.</li>
+<li>Run it from <strong>Plugins → Development</strong>. Edit the text, then export just the three ads as PNGs at 1×. The fourth frame contains the instructions.</li>
+<li>Open the <a href="https://maestrogtm.com/linkedin-ad-mockup/">LinkedIn ad mockup</a> and add your PNG and feed copy. Check landscape and square on both desktop and mobile. Use the mobile view for portrait.</li></ol>
+<h2>Why did the old plugin run?</h2>
+<p>Figma reads the files in the folder you registered. If you used the manifest helper, copy both prepared files back to the starter folder. Stop the starter’s build watcher so it can’t replace <code>code.js</code>.</p>
+<footer><a href="https://github.com/timkeeeeeen/maestro-ad-frames/discussions">Ask a setup question</a><a href="https://timkeeeeeen.github.io/maestro-ad-copy-check/">Edit in your browser ↗</a></footer>
+</main></body></html>
